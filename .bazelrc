@@ -2,6 +2,10 @@ build --incompatible_enable_cc_toolchain_resolution
 build --enable_bzlmod=true
 build --lockfile_mode=off
 
+build --remote_cache=grpc://192.168.1.104:8980
+build --remote_upload_local_results=true
+
+
 build --cxxopt=-std=c++17
 build --host_cxxopt=-std=c++17
 build:host_clang22 --extra_toolchains=@llvm//toolchain:all
